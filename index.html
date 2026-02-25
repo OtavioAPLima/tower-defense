@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="principal">
+            <nav id="menu">
+                <h1>Tower Defense</h1>
+                <button class="botaoMenu" id="Jogar" onclick="jogar()">Jogar</button>
+                <button class="botaoMenu" id="Configuracoes" onclick="configuracoes()">Configurações</button>
+                <button class="botaoMenu" id="Conta" onclick="conta()">Conta</button>
+            </nav>
+            <div id="jogo">
+                
+                <div id="meio">
+                    <div id="topo">
+                        <div id="score">
+                            <div id="posicaoInimigo">posicaoInimigo</div></br>
+                            <div id="posicaoProjetil">posicaoProjetil</div></br>
+                            <div id="rangeTorre">rangeTorre</div>
+                        </div>
+                        <button id="pause" onclick="pause()">I I</button>
+                    </div>
+
+                    <div id="torre">
+                        <div class="vida">
+                            <div class="dano"></div>
+                        </div>
+                    </div>
+
+                    <div class="rangeTiro">
+                        <div id="projetil"></div>
+                    </div>
+
+                    <div id="baixo">
+                        <button id="exibicao" onclick="exibicao()"></button>
+                        <div id="tempo">
+                            <button onclick="voltartempo()"></button>
+                            <div id="intervalo">1</div>
+                            <button onclick="aumentartempo()"></button>
+                        </div>
+                    </div>
+
+                </div>
+                
+            </div>
+        </div>
+        <script src="../javaScript/index.js"></script>
+    </body>
+</html>
